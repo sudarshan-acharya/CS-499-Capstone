@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -249,7 +250,7 @@
 
             <p>
                 <a class="button-link"
-                   href="https://snhu-my.sharepoint.com/personal/sudarshan_acharya_snhu_edu/_layouts/15/stream.aspx?id=%2Fpersonal%2Fsudarshan%5Facharya%5Fsnhu%5Fedu%2FDocuments%2FCS499%20Milestone%20One%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Eebc11c2d%2D711f%2D46c4%2Db703%2D6468b21ad905"
+                   href="https://snhu-my.sharepoint.com/personal/sudarshan_acharya_snhu_edu/_layouts/15/stream.aspx?id=%2Fpersonal%2Fsudarshan%5Facharya_snhu_edu%2FDocuments%2FCS499%20Milestone%20One%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Eebc11c2d%2D711f%2D46c4%2Db703%2D6468b21ad905"
                    target="_blank"
                    rel="noopener noreferrer">
                     Watch Code Review Video (35 Minutes)
@@ -297,9 +298,11 @@
 
             <p>
                 This enhancement improved how users search for and
-                organize events. I implemented and tested the Trie-based
-                search and filters, including searching with different
-                capitalization and searching for no matches.
+                organize events. I tested the Trie search with different
+                prefixes, capitalization, multiple matches, duplicate
+                names, empty searches, and searches with no matches.
+                I also tested the search and filters in the Android
+                emulator.
             </p>
 
             <h3>Enhancement 3: Databases</h3>
@@ -309,16 +312,18 @@
             </p>
 
             <ul>
-                <li>Implemented password hashing.</li>
-                <li>Improved database migration.</li>
-                <li>Enabled foreign-key enforcement.</li>
-                <li>Improved data integrity.</li>
+                <li>Implemented PBKDF2-HMAC-SHA-256 password hashing.</li>
+                <li>Added unique random salts for user passwords.</li>
+                <li>Used 600,000 iterations for password hashing.</li>
+                <li>Improved database migration and foreign-key enforcement.</li>
+                <li>Improved data integrity and user account security.</li>
             </ul>
 
             <p>
                 This enhancement focused on improving database security
-                and making the application better at protecting user
-                information and maintaining its data.
+                and protecting user information. Passwords are stored
+                as hashes instead of plain text, and database changes
+                help maintain data integrity.
             </p>
 
         </section>
