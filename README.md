@@ -32,9 +32,10 @@ This repository contains my professional ePortfolio for the CS-499 Computer Scie
 
 ### Enhancement 3: Databases
 
-- Implemented password hashing.
+- Implemented PBKDF2-HMAC-SHA-256 password hashing.
+- Added unique random salts for user passwords.
 - Improved database migration and foreign-key enforcement.
-- Improved data integrity.
+- Improved data integrity and user account security.
 
 ## Repository Contents
 
