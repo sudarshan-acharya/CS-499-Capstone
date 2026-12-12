@@ -2,11 +2,17 @@
 
 ## Professional ePortfolio
 
-This repository contains my professional ePortfolio for the CS-499 Computer Science Capstone course. It showcases my academic background, technical skills, projects, and enhancements to an Android Event Tracking application originally developed in CS-360.
+This repository contains my professional ePortfolio for the CS-499 Computer Science Capstone course at Southern New Hampshire University. It showcases my academic background, technical skills, projects, and enhancements to an Android Event Tracking application originally developed in CS-360.
 
 ## Portfolio Website
 
 [Visit My CS-499 Portfolio](https://sudarshan-acharya.github.io/CS-499-Capstone/)
+
+## Professional Self-Assessment
+
+The professional self-assessment discusses my experience throughout the Computer Science program, the skills I developed, my career goals, and how my capstone artifacts demonstrate my abilities.
+
+[View Professional Self-Assessment](documents/Self_Assessment_Sudarshan.docx)
 
 ## Capstone Project
 
@@ -14,12 +20,16 @@ This repository contains my professional ePortfolio for the CS-499 Computer Scie
 
 **Technologies:** Java, Android Studio, SQLite
 
+### Code Review
+
+[Watch CS-499 Code Review Video](https://youtu.be/LgcYeIl6rSc)
+
 ### Enhancement 1: Software Design and Engineering
 
 - Introduced EventRepository and EventViewModel.
 - Improved separation of application responsibilities.
-- Improved navigation and event deletion confirmation.
-- Submitted for instructor review and received a Meets Expectations evaluation.
+- Improved navigation.
+- Maintained the existing event deletion confirmation.
 
 ### Enhancement 2: Algorithms and Data Structures
 
@@ -28,7 +38,6 @@ This repository contains my professional ePortfolio for the CS-499 Computer Scie
 - Added All, Upcoming, and Past event filters.
 - Improved event list usability and interface layout.
 - Added automated unit tests for Trie functionality.
-- Completed Milestone Three enhancement and testing.
 
 ### Enhancement 3: Databases
 
@@ -37,10 +46,19 @@ This repository contains my professional ePortfolio for the CS-499 Computer Scie
 - Improved database migration and foreign-key enforcement.
 - Improved data integrity and user account security.
 
+## Project Documents and Artifacts
+
+- [Professional Self-Assessment](documents/Self_Assessment_Sudarshan.docx)
+- [Enhancement Narratives](documents/Narratives_Sudarshan.docx)
+- [Original Event Tracking Application](artifacts/Original_Event_Tracking.zip)
+- [Enhanced Event Tracking Application](artifacts/Enhanced_Event_Tracking.zip)
+
 ## Repository Contents
 
 - `index.html` - Main portfolio webpage.
 - `README.md` - Repository information and project overview.
+- `documents/` - Professional self-assessment and enhancement narratives.
+- `artifacts/` - Original and enhanced Android application files.
 
 ## Author
 
