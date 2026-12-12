@@ -49,7 +49,7 @@ This repository contains my professional ePortfolio for the CS-499 Computer Scie
 - [Professional Self-Assessment](documents/Self%20Assessment_Sudarshan.docx)
 - [Enhancement Narratives](documents/Narratives_Sudarshan.docx)
 - [Original Event Tracking Application](artifacts/SudarshanAcharya_Original_EventTracking.zip)
-- [Enhanced Event Tracking Application (artifacts/SudarshanAcharya_Enhanced_EventTracking_Final_Project.zip)
+- [Enhanced Event Tracking Application](artifacts/SudarshanAcharya_Enhanced_EventTracking_Final_Project.zip)
 
 ## Repository Contents
 
