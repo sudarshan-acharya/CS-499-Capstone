@@ -10,9 +10,7 @@ This repository contains my professional ePortfolio for the CS-499 Computer Scie
 
 ## Professional Self-Assessment
 
-The professional self-assessment discusses my experience throughout the Computer Science program, the skills I developed, my career goals, and how my capstone artifacts demonstrate my abilities.
-
-[View Professional Self-Assessment](documents/Self_Assessment_Sudarshan.docx)
+[View Professional Self-Assessment](documents/Self%20Assessment_Sudarshan.docx)
 
 ## Capstone Project
 
@@ -48,10 +46,10 @@ The professional self-assessment discusses my experience throughout the Computer
 
 ## Project Documents and Artifacts
 
-- [Professional Self-Assessment](documents/Self_Assessment_Sudarshan.docx)
+- [Professional Self-Assessment](documents/Self%20Assessment_Sudarshan.docx)
 - [Enhancement Narratives](documents/Narratives_Sudarshan.docx)
-- [Original Event Tracking Application](artifacts/Original_Event_Tracking.zip)
-- [Enhanced Event Tracking Application](artifacts/Enhanced_Event_Tracking.zip)
+- [Original Event Tracking Application](artifacts/SudarshanAcharya_Original_EventTracking.zip)
+- [Enhanced Event Tracking Application (artifacts/SudarshanAcharya_Enhanced_EventTracking_Final_Project.zip)
 
 ## Repository Contents
 
