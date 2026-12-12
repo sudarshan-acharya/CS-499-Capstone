@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -37,6 +36,7 @@
             text-align: center;
             position: sticky;
             top: 0;
+            z-index: 10;
         }
 
         nav a {
@@ -81,14 +81,6 @@
             color: #218838;
         }
 
-        .progress {
-            color: #b7791f;
-        }
-
-        .planned {
-            color: #68778a;
-        }
-
         .button-link {
             display: inline-block;
             background-color: #172b4d;
@@ -96,7 +88,7 @@
             padding: 10px 16px;
             border-radius: 5px;
             text-decoration: none;
-            margin-top: 8px;
+            margin: 8px 8px 8px 0;
         }
 
         .button-link:hover {
@@ -144,6 +136,7 @@
     </header>
 
     <nav>
+        <a href="#self-assessment">Self-Assessment</a>
         <a href="#about">About Me</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
@@ -152,6 +145,119 @@
     </nav>
 
     <main>
+
+        <section id="self-assessment">
+            <h2>Professional Self-Assessment</h2>
+
+            <h3>My Experience and Skills</h3>
+
+            <p>
+                Throughout the Computer Science major at Southern New Hampshire
+                University, I have developed a better understanding of software
+                development and how different areas of computer science work
+                together. Courses in software engineering, databases, data
+                structures, algorithms, and security helped me build a stronger
+                technical foundation. Working on projects also gave me the
+                opportunity to apply what I learned instead of only studying
+                the concepts.
+            </p>
+
+            <p>
+                One of the most important parts of my learning experience was
+                developing and improving applications. In my CS-360 course, I
+                created an Android Event Tracking application using Java,
+                Android Studio, and SQLite. I later used this application for
+                my capstone project and made improvements in software design,
+                algorithms and data structures, and database security. This
+                helped me understand how to organize code, make applications
+                easier to maintain, and improve existing functionality without
+                starting over.
+            </p>
+
+            <p>
+                I also gained experience with data structures and algorithms
+                by implementing a Trie for event-name searching. This helped
+                me understand how choosing the right data structure can improve
+                how users interact with an application. I also worked with
+                databases using SQLite and MongoDB, which helped me understand
+                how application data is stored, organized, and managed. In
+                addition, I learned about security practices such as password
+                hashing, salting, and authentication. I applied these concepts
+                in my capstone application and in my CS-465 full-stack
+                development project, where I worked with JavaScript, Node.js,
+                Express, Angular, MongoDB, and JSON Web Tokens.
+            </p>
+
+            <p>
+                Besides technical skills, I have also developed communication
+                and teamwork skills through my previous work experience as a
+                team lead. That experience taught me the importance of
+                communicating clearly, coordinating tasks, and working with
+                others to complete responsibilities. These skills are also
+                important in software development because developers need to
+                explain their work, understand requirements, and communicate
+                with team members and stakeholders.
+            </p>
+
+            <p>
+                As I move forward, my main career goal is to work in software
+                development, especially in a back-end development role. I am
+                also interested in improving my skills in software testing
+                and automation. The projects I completed during this program
+                have helped me understand the development process more clearly
+                and have given me practical examples of my work that I can
+                share with potential employers.
+            </p>
+
+            <h3>My ePortfolio and Artifacts</h3>
+
+            <p>
+                My professional ePortfolio brings together my academic work
+                and the skills I developed throughout the Computer Science
+                program. The main technical artifact is my Android Event
+                Tracking application, which I originally created in CS-360
+                and later enhanced for this capstone project. I selected
+                this application because it allowed me to demonstrate
+                different areas of computer science through one project.
+            </p>
+
+            <p>
+                The three enhancements show different parts of my development
+                skills. The first enhancement focused on software design and
+                engineering by improving the application's organization
+                through the EventRepository and EventViewModel. The second
+                focused on algorithms and data structures by adding Trie-based
+                event searching and event filters. The third focused on
+                databases by improving account security, database structure,
+                and account deletion functionality.
+            </p>
+
+            <p>
+                Together, these enhancements show how I can improve an
+                existing application, apply different programming concepts,
+                and consider the needs of users. My ePortfolio also includes
+                the original and enhanced application, the code review video,
+                and the narratives explaining the work completed for each
+                enhancement.
+            </p>
+
+            <p>
+                Overall, completing this program and developing my ePortfolio
+                has helped me recognize the progress I have made as a computer
+                science student. I still have more to learn, but I now have a
+                stronger foundation and practical project experience that I
+                can continue building on as I begin my career in the technology
+                field.
+            </p>
+
+            <p>
+                <a href="documents/Self_Assessment_Sudarshan.docx"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View or Download Professional Self-Assessment
+                </a>
+            </p>
+        </section>
 
         <section id="about">
             <h2>About Me</h2>
@@ -250,31 +356,24 @@
 
             <p>
                 <a class="button-link"
-                   href="https://snhu-my.sharepoint.com/personal/sudarshan_acharya_snhu_edu/_layouts/15/stream.aspx?id=%2Fpersonal%2Fsudarshan%5Facharya_snhu_edu%2FDocuments%2FCS499%20Milestone%20One%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Eebc11c2d%2D711f%2D46c4%2Db703%2D6468b21ad905"
+                   href="https://youtu.be/LgcYeIl6rSc"
                    target="_blank"
                    rel="noopener noreferrer">
-                    Watch Code Review Video (35 Minutes)
+                    Watch Code Review Video
                 </a>
-            </p>
-
-            <p>
-                <small>
-                    Note: Viewing the video requires an authorized
-                    SNHU account.
-                </small>
             </p>
 
             <h3>Enhancement 1: Software Design and Engineering</h3>
 
             <p class="status completed">
-                Status: Completed - Meets Expectations
+                Status: Completed
             </p>
 
             <ul>
                 <li>Introduced EventRepository and EventViewModel.</li>
                 <li>Separated database operations from screen responsibilities.</li>
                 <li>Improved application navigation.</li>
-                <li>Added event deletion confirmation.</li>
+                <li>Maintained the existing event deletion confirmation.</li>
             </ul>
 
             <p>
@@ -326,6 +425,29 @@
                 help maintain data integrity.
             </p>
 
+            <h3>Capstone Documents</h3>
+
+            <p>
+                <a href="documents/Narratives_Sudarshan.docx"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View or Download Enhancement Narratives
+                </a>
+            </p>
+
+            <h3>Original and Enhanced Artifacts</h3>
+
+            <p>
+                <a class="button-link"
+                   href="artifacts/Original_Event_Tracking.zip">
+                    Download Original Application
+                </a>
+
+                <a class="button-link"
+                   href="artifacts/Enhanced_Event_Tracking.zip">
+                    Download Enhanced Application
+                </a>
+            </p>
         </section>
 
         <section id="contact">
@@ -348,7 +470,6 @@
                     CS-499-Capstone
                 </a>
             </p>
-
         </section>
 
     </main>
