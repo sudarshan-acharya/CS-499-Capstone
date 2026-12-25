@@ -62,6 +62,6 @@ This repository contains my professional ePortfolio for the CS-499 Computer Scie
 
 Sudarshan Acharya
 
-Computer Science Student
+Computer Science Graduate
 
 GitHub: [sudarshan-acharya](https://github.com/sudarshan-acharya)
