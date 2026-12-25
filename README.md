@@ -2,7 +2,9 @@
 
 ## Professional ePortfolio
 
-This repository contains my professional ePortfolio for the CS-499 Computer Science Capstone course at Southern New Hampshire University. It showcases my academic background, technical skills, projects, and enhancements to an Android Event Tracking application originally developed in CS-360.
+This repository contains my professional ePortfolio developed for the CS-499 Computer Science Capstone at Southern New Hampshire University. It presents my academic background, technical skills, software development projects, and enhancements to an Android Event Tracking application originally developed in CS-360.
+
+I earned a Bachelor of Science in Computer Science with a 3.9 GPA and Summa Cum Laude honors.
 
 ## Portfolio Website
 
@@ -14,9 +16,11 @@ This repository contains my professional ePortfolio for the CS-499 Computer Scie
 
 ## Capstone Project
 
-**Original Artifact:** Event Tracking Android Application
+**Project:** Event Tracking Android Application
 
-**Technologies:** Java, Android Studio, SQLite
+**Original Technologies:** Java, Android Studio, SQLite
+
+The original application was enhanced in three areas to improve its software design, functionality, data structures, and database security.
 
 ### Code Review
 
@@ -26,7 +30,7 @@ This repository contains my professional ePortfolio for the CS-499 Computer Scie
 
 - Introduced EventRepository and EventViewModel.
 - Improved separation of application responsibilities.
-- Improved navigation.
+- Improved application navigation.
 - Maintained the existing event deletion confirmation.
 
 ### Enhancement 2: Algorithms and Data Structures
@@ -60,8 +64,7 @@ This repository contains my professional ePortfolio for the CS-499 Computer Scie
 
 ## Author
 
-Sudarshan Acharya
-
-Computer Science Graduate
+**Sudarshan Acharya**  
+Computer Science Graduate, Southern New Hampshire University
 
 GitHub: [sudarshan-acharya](https://github.com/sudarshan-acharya)
